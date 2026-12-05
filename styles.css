@@ -87,7 +87,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .loader { position: fixed; inset: 0; z-index: 200; background: #16181c; display: grid; place-items: center; clip-path: inset(0 0 0 0); transition: clip-path .9s var(--ease-io); }
 .loader.is-done { clip-path: inset(0 0 100% 0); pointer-events: none; }
 .no-loader .loader, :root:not(.js) .loader { display: none; }
-.loader__inner { display: flex; align-items: center; gap: 0; }
+.loader__inner { display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.loader__full { width: min(300px, 78vw); height: auto; opacity: 0; transform: translateY(8px) scale(.96); animation: ldLogo .6s var(--ease) .7s forwards; }
 .loader__mark { position: relative; width: 56px; height: 56px; display: grid; place-items: center; }
 .loader__ring { position: absolute; inset: 6px; border-radius: 50%; border: 3px solid #fff; transform: scale(0); animation: ldRing .55s var(--ease) .05s forwards, ldOut .3s ease .75s forwards; }
 .loader__dot { position: absolute; width: 26px; height: 26px; border-radius: 50%; background: #fff; transform: scale(0); animation: ldRing .5s var(--ease) .1s forwards, ldOut .3s ease .75s forwards; }
